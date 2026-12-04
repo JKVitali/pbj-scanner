@@ -1,38 +1,38 @@
 grupo,ativo,indicador,valor,data,var_1d,var_7d,var_30d,tipo_var,percentil,faixa
-Preço e sentimento,BTC,Preço (US$),58913.2,2026-12-02,-1.14671,-2.24731,-23.1708,pct,83,
-Preço e sentimento,BTC,Fear & Greed (0–100),13,2026-12-03,1,2,-13,abs,5,medo extremo
-Valuation on-chain,BTC,MVRV,1.11579,2026-12-02,-0.01195,-0.02031,-0.30413,abs,17,faixa intermediária
-Mineradores,BTC,"Hash rate (média 7d, TH/s)",9.62751e+08,2026-12-02,-0.286007,-7.91775,-7.06365,pct,96,
-Mineradores,BTC,Hash ribbon (MM30/MM60),0.972548,2026-12-03,-0.002631,-0.013784,-0.076282,abs,7,capitulação de mineradores
-Mineradores,BTC,"Hashprice (US$/TH/s/dia, média 7d)",0.0282154,2026-12-02,0.0294252,-8.89282,-24.9495,pct,9,
-Mineradores,BTC,Puell (receita/MM365),0.880278,2026-12-02,0.113991,-0.006742,-0.003781,abs,35,intermediário
-Mineradores,BTC,Dificuldade,1.45089e+14,2026-12-02,0,7.61363,-2.20807,pct,98,
-Atividade,BTC,Endereços ativos (média 7d),681431,2026-12-02,-0.246205,-0.692547,4.66614,pct,55,
-Derivativos,BTC,DVOL (vol. implícita 30d),77.25,2026-12-03,26.08,24.83,37.52,abs,92,
-Derivativos,BTC,Funding perpétuo (% a.a.),-67.6125,2026-12-03,-62.3681,-82.1767,-101.99,abs,1,vendedores pagam
-Preço e sentimento,ETH,Preço (US$),1645.4,2026-12-02,-0.95112,-2.63675,-26.8444,pct,56,
-Preço e sentimento,ETH,ETH/BTC,0.0279291,2026-12-02,0.197402,-0.398784,-4.78185,pct,29,
-Valuation on-chain,ETH,MVRV,0.831099,2026-12-02,-0.005882,-0.014093,-0.186621,abs,15,abaixo do custo realizado
-Atividade,ETH,Endereços ativos (média 7d),892394,2026-12-02,1.97478,7.16862,12.5153,pct,96,
-Fluxos,ETH,"Netflow exchanges, 7d (US$)",5.24938e+08,2026-12-03,4.584e+07,1.96994e+08,1.6414e+09,abs,95,"entrada líquida (pressão vendedora, hipótese)"
-DeFi,ETH,TVL da rede (US$),3.44327e+10,2026-12-03,-5.02634,-5.55386,-20.4903,pct,54,
-DeFi,ETH,Stablecoins na rede (US$),1.28086e+11,2026-12-03,-0.208798,-0.0990539,-7.28551,pct,85,
-Derivativos,ETH,DVOL (vol. implícita 30d),74.77,2026-12-03,13.48,8.74,22.58,abs,76,
-Derivativos,ETH,Funding perpétuo (% a.a.),0.374921,2026-12-03,-0.308067,2.89731,-20.5483,abs,31,normal
-Preço e sentimento,SOL,Preço (US$),70.5769,2026-12-02,-2.64557,0.318965,-23.1129,pct,45,
-Preço e sentimento,SOL,SOL/BTC,0.00119798,2026-12-02,-1.51621,2.62527,0.0752999,pct,41,
-DeFi,SOL,TVL da rede (US$),4.40971e+09,2026-12-03,-5.26634,-3.74796,-18.3955,pct,48,
-DeFi,SOL,Stablecoins na rede (US$),1.27111e+10,2026-12-03,-0.433948,-4.09033,-12.9943,pct,73,
-Preço e sentimento,LINK,Preço (US$),8.83639,2026-12-02,-0.861422,-2.19812,-20.4624,pct,50,
-Preço e sentimento,LINK,LINK/BTC,0.00014999,2026-12-02,0.288576,0.0503621,3.52525,pct,31,
-Valuation on-chain,LINK,MVRV,0.78749,2026-12-02,-0.005454,-0.015888,-0.143203,abs,9,abaixo do custo realizado
-Atividade,LINK,Endereços ativos (média 7d),4370,2026-12-02,-2.83337,-0.416694,-4.47789,pct,71,
-Preço e sentimento,SKY,Preço (US$),0.0505644,2026-12-03,-0.44379,23.4299,-22.7122,pct,50,
-Preço e sentimento,SKY,SKY/ETH,3.07305e-05,2026-12-03,-0.44501,26.7716,10.2687,pct,42,
+Preço e sentimento,BTC,Preço (US$),52984.7,2026-12-03,-10.0631,-12.2993,-31.7697,pct,81,
+Preço e sentimento,BTC,Fear & Greed (0–100),6,2026-12-04,-7,-6,-28,abs,0,medo extremo
+Valuation on-chain,BTC,MVRV,1.01065,2026-12-03,-0.10514,-0.12855,-0.42783,abs,13,faixa intermediária
+Mineradores,BTC,"Hash rate (média 7d, TH/s)",9.72592e+08,2026-12-03,1.02219,-5.41738,-5.1774,pct,96,
+Mineradores,BTC,Hash ribbon (MM30/MM60),0.972842,2026-12-04,8.1e-05,-0.014281,-0.070188,abs,7,capitulação de mineradores
+Mineradores,BTC,"Hashprice (US$/TH/s/dia, média 7d)",0.0278676,2026-12-03,-1.23251,-8.79404,-23.9361,pct,9,
+Mineradores,BTC,Puell (receita/MM365),0.743774,2026-12-03,-0.136504,-0.002858,-0.193382,abs,24,intermediário
+Mineradores,BTC,Dificuldade,1.45089e+14,2026-12-03,0,7.61363,-2.20807,pct,98,
+Atividade,BTC,Endereços ativos (média 7d),710232,2026-12-03,4.2265,4.59748,7.50871,pct,60,
+Derivativos,BTC,DVOL (vol. implícita 30d),81.48,2026-12-04,7.38,29.85,43.42,abs,95,
+Derivativos,BTC,Funding perpétuo (% a.a.),-85.0591,2026-12-04,-13.1576,-98.8704,-128.254,abs,0,vendedores pagam
+Preço e sentimento,ETH,Preço (US$),1617.61,2026-12-03,-1.68895,-4.02162,-29.1271,pct,55,
+Preço e sentimento,ETH,ETH/BTC,0.0305298,2026-12-03,9.31161,9.43882,3.87311,pct,37,
+Valuation on-chain,ETH,MVRV,0.820105,2026-12-03,-0.010994,-0.02386,-0.212075,abs,15,abaixo do custo realizado
+Atividade,ETH,Endereços ativos (média 7d),878353,2026-12-03,-1.57336,-0.0978147,11.6655,pct,95,
+Fluxos,ETH,"Netflow exchanges, 7d (US$)",5.44565e+08,2026-12-04,-1.0875e+08,2.65094e+08,1.58642e+09,abs,96,"entrada líquida (pressão vendedora, hipótese)"
+DeFi,ETH,TVL da rede (US$),3.40004e+10,2026-12-04,-5.82702,-7.03339,-21.7965,pct,54,
+DeFi,ETH,Stablecoins na rede (US$),1.28235e+11,2026-12-04,0.111639,-0.322581,-6.41762,pct,85,
+Derivativos,ETH,DVOL (vol. implícita 30d),79.04,2026-12-04,5.77,14.43,27.14,abs,82,
+Derivativos,ETH,Funding perpétuo (% a.a.),0.516178,2026-12-04,0.19852,11.6551,-40.8551,abs,31,normal
+Preço e sentimento,SOL,Preço (US$),68.9557,2026-12-03,-2.29707,-2.7323,-25.9801,pct,45,
+Preço e sentimento,SOL,SOL/BTC,0.00130143,2026-12-03,8.63491,10.9086,8.48544,pct,47,
+DeFi,SOL,TVL da rede (US$),4.36233e+09,2026-12-04,-5.53658,-5.73764,-19.0171,pct,47,
+DeFi,SOL,Stablecoins na rede (US$),1.20882e+10,2026-12-04,-4.90792,-4.12582,-15.2847,pct,70,
+Preço e sentimento,LINK,Preço (US$),8.61006,2026-12-03,-2.56134,-6.98504,-22.1879,pct,49,
+Preço e sentimento,LINK,LINK/BTC,0.000162501,2026-12-03,8.3411,6.05951,14.0428,pct,35,
+Valuation on-chain,LINK,MVRV,0.770676,2026-12-03,-0.016814,-0.050637,-0.159206,abs,7,abaixo do custo realizado
+Atividade,LINK,Endereços ativos (média 7d),4408.57,2026-12-03,0.882641,-2.78172,-5.54314,pct,71,
+Preço e sentimento,SKY,Preço (US$),0.048545,2026-12-04,-3.99372,15.9871,-25.6686,pct,49,
+Preço e sentimento,SKY,SKY/ETH,3.00682e-05,2026-12-04,-3.80837,21.08,8.51563,pct,40,
 Valuation on-chain,SKY,MVRV do MKR,1.53136,2026-03-25,0.00039,0.0004,0.13177,abs,88,faixa intermediária
-DeFi,SKY,TVL do Sky Lending (US$),3.61739e+09,2026-12-03,-7.2012,22.8399,-27.559,pct,26,
-Derivativos,BTC,Dominância do BTC (%),55.1037,2026-12-03,,,,abs,,snapshot do dia
-Derivativos,ETH,Dominância do ETH (%),10.3369,2026-12-03,,,,abs,,snapshot do dia
-Derivativos,BTC,Put/call OI BTC (Deribit),0.799603,2026-12-03,,,,abs,,snapshot do dia
-Derivativos,ETH,Put/call OI ETH (Deribit),0.642281,2026-12-03,,,,abs,,snapshot do dia
-Derivativos,BTC,"OI futuros BTC (Deribit, contratos)",1.74042e+09,2026-12-03,,,,abs,,snapshot do dia
+DeFi,SKY,TVL do Sky Lending (US$),3.60723e+09,2026-12-04,-7.1694,23.523,-25.6189,pct,26,
+Derivativos,BTC,Dominância do BTC (%),55.7429,2026-12-04,,,,abs,,snapshot do dia
+Derivativos,ETH,Dominância do ETH (%),10.3953,2026-12-04,,,,abs,,snapshot do dia
+Derivativos,BTC,Put/call OI BTC (Deribit),0.845357,2026-12-04,,,,abs,,snapshot do dia
+Derivativos,ETH,Put/call OI ETH (Deribit),0.582518,2026-12-04,,,,abs,,snapshot do dia
+Derivativos,BTC,"OI futuros BTC (Deribit, contratos)",1.61965e+09,2026-12-04,,,,abs,,snapshot do dia
