@@ -7,7 +7,9 @@ import io, os, re, sys, time, zipfile, datetime as dt
 import pandas as pd, requests
 import functools
 print = functools.partial(print, flush=True)
-UA = {"User-Agent": "PBJ Scanner Joelso Vitali jkvitali@users.noreply.github.com", "Accept-Encoding": "gzip, deflate"}
+CONTATO = os.environ.get("SEC_EMAIL", "").strip()
+if not CONTATO: print("AVISO: segredo SEC_EMAIL ausente; a SEC tende a recusar")
+UA = {"User-Agent": f"PBJ Scanner Joelso Vitali {CONTATO or 'jkvitali@users.noreply.github.com'}", "Accept-Encoding": "gzip, deflate", "Host": "www.sec.gov"}
 PAGINA = "https://www.sec.gov/data-research/sec-markets-data/insider-transactions-data-sets"
 PASTAS = ["/files/structureddata/data/insider-transactions-data-sets/", "/files/datastandardsinnovation/data/insider-transactions-data-sets/"]
 LINKS = {}
