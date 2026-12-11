@@ -4,6 +4,8 @@
 volume medio diario e dias para zerar (days to cover). Rebaixa tudo a cada execucao (arquivo pequeno)."""
 import os, sys, time, json
 import pandas as pd, requests
+import functools
+print = functools.partial(print, flush=True)
 URL = "https://api.finra.org/data/group/otcMarket/name/consolidatedShortInterest"
 H = {"Accept": "application/json", "Content-Type": "application/json", "User-Agent": "pbj-scanner research"}
 tick = [l.strip() for l in open("acoes_eua.txt") if l.strip() and not l.startswith("#")]
@@ -13,6 +15,7 @@ def pagina(valores, off):
     corpo = {"limit": 5000, "offset": off, "domainFilters": [{"fieldName": "symbolCode", "values": valores}]}
     for k in range(4):
         r = requests.post(URL, headers=H, data=json.dumps(corpo), timeout=120)
+        if r.status_code == 204: return []
         if r.status_code == 200: return r.json() if r.text.strip() else []
         if r.status_code in (429, 500, 502, 503): time.sleep(10 * (k + 1)); continue
         raise RuntimeError(f"HTTP {r.status_code}: {r.text[:300]}")
@@ -23,11 +26,14 @@ def main():
     for i in range(0, len(L), 20):
         grupo, off = L[i:i + 20], 0
         while True:
-            p = pagina(grupo, off); linhas += p
+            p = pagina(grupo, off); linhas += p; print(grupo[0], "...", len(p), "linhas")
             if len(p) < 5000: break
             off += 5000
         time.sleep(1)
-    if not linhas: sys.exit("FINRA nao devolveu linhas")
+    if not linhas:
+        r = requests.post(URL, headers=H, data=json.dumps({"limit": 3}), timeout=120)
+        print("teste sem filtro: HTTP", r.status_code, r.text[:600])
+        sys.exit("FINRA nao devolveu linhas para as acoes da lista")
     d = pd.DataFrame(linhas)
     print("colunas:", list(d.columns))
     pega = lambda *n: next((d[c] for c in n if c in d), None)
