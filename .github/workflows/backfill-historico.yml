@@ -1,6 +1,8 @@
-name: Backfill historico (PBJ) - rodar uma vez
+name: Backfill historico (PBJ) - semanal
 
 on:
+  schedule:
+    - cron: "30 21 * * 5"   # sexta, 18:30 de Brasilia
   workflow_dispatch:
     inputs:
       anos:
@@ -24,7 +26,15 @@ jobs:
           python-version: "3.11"
       - run: pip install -r requirements.txt
       - name: Baixar e calcular historico
-        run: python backfill_historico.py --anos "${{ github.event.inputs.anos }}" --janela "${{ github.event.inputs.janela }}"
+        run: python backfill_historico.py --anos "${{ github.event.inputs.anos || '10' }}" --janela "${{ github.event.inputs.janela || '3' }}"
+      - name: Juros e macro (FRED, BCB, Yahoo)
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: pip install requests && python backfill_macro.py
+        continue-on-error: true
+      - name: Dividendos de REITs e FIIs
+        run: python coleta_dividendos.py
+        continue-on-error: true
       - name: Salvar no repositorio
         run: |
           git config user.name  "pbj-scanner-bot"
