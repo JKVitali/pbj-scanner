@@ -11,18 +11,19 @@ permissions:
 jobs:
   coleta:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
       - run: pip install pandas requests
-      - name: Compras e vendas de diretores (SEC)
-        run: python coleta_insiders.py
-        continue-on-error: true
       - name: Posicao vendida (FINRA)
         run: python coleta_short.py
+        continue-on-error: true
+      - name: Compras e vendas de diretores (SEC)
+        run: python coleta_insiders.py
+        timeout-minutes: 40
         continue-on-error: true
       - name: Salvar no repositorio
         run: |
