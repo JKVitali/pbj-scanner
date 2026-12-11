@@ -20,6 +20,11 @@ def universo(extra_csv=None):
         t = list(dict.fromkeys(t + [x for x in b if x != "CLPUSD=X"]))
     return t
 
+def extras(caminho="ativos_extra.txt"):
+    if not os.path.exists(caminho): return []
+    with open(caminho) as f:
+        return [x for linha in f if not linha.startswith("#") for x in linha.split()]
+
 def seguro(t): return re.sub(r"[^A-Za-z0-9._=-]", "_", t).replace("^", "_")
 
 def baixa(tickers, anos):
@@ -70,13 +75,19 @@ def main():
     ap.add_argument("--anos", type=int, default=10); ap.add_argument("--janela", type=int, default=3)
     ap.add_argument("--universo", default=""); a = ap.parse_args()
     os.makedirs("data/prices", exist_ok=True); os.makedirs("history", exist_ok=True)
-    dados = baixa(universo(a.universo), a.anos)
+    base = universo(a.universo)
+    todos = list(dict.fromkeys(base + extras()))
+    dados = baixa(todos, a.anos)
+    sem = [t for t in todos if t not in dados]
+    with open("data/sem_dados.txt", "w") as f: f.write("\n".join(sem) + "\n")
+    print("sem dados:", len(sem), " ".join(sem))
     desde = pd.Timestamp.today().normalize() - pd.DateOffset(years=a.janela)
     R, H = [], []
     for t, df in dados.items():
         df.index = pd.to_datetime(df.index).tz_localize(None)
         p = df[["Open", "High", "Low", "Close", "Volume"]].copy(); p.index.name = "date"
         p.to_csv(f"data/prices/{seguro(t)}.csv", float_format="%.6g")
+        if t not in base: continue  # extras: so precos
         R.append(serie_retornos(t, df, desde)); H += serie_hurst(t, df, desde)
     pd.concat(R).to_csv("history/returns_hist.csv", index=False, float_format="%.4f")
     pd.DataFrame(H).to_csv("history/hurst_hist.csv", index=False)
