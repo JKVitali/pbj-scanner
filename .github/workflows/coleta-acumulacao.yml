@@ -22,6 +22,8 @@ jobs:
         run: python coleta_short.py
         continue-on-error: true
       - name: Compras e vendas de diretores (SEC)
+        env:
+          SEC_EMAIL: ${{ secrets.SEC_EMAIL }}
         run: python coleta_insiders.py
         timeout-minutes: 40
         continue-on-error: true
