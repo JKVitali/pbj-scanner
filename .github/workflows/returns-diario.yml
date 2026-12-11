@@ -2,8 +2,8 @@ name: Retornos diarios (PBJ)
 
 on:
   schedule:
-    # Dias uteis as 20:45 UTC (17:45 em Brasilia), depois do Hurst e antes da rotina das 18:44
-    - cron: "45 20 * * 1-5"
+    # Dias uteis as 21:30 UTC (18:30 em Brasilia): depois do fechamento de Nova York o ano todo
+    - cron: "30 21 * * 1-5"
   workflow_dispatch: {}
 
 concurrency:
