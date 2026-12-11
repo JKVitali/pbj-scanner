@@ -22,7 +22,8 @@ FRED = {  # serie: descricao
  "T5YIFR":"inflacao implicita 5a5a","T10Y2Y":"curva 10a-2a","T10Y3M":"curva 10a-3m","FEDFUNDS":"Fed funds efetiva (mensal)","DFF":"Fed funds efetiva (diaria)",
  "SOFR":"SOFR","BAMLH0A0HYM2":"spread high yield","BAMLC0A0CM":"spread grau de investimento","MORTGAGE30US":"hipoteca 30a","UNRATE":"desemprego EUA",
  "CPIAUCSL":"CPI EUA","PCEPILFE":"PCE core","M2SL":"M2 EUA","WALCL":"balanco do Fed","RRPONTSYD":"reverse repo","DTWEXBGS":"dolar amplo (Fed)",
- "VIXCLS":"VIX","DCOILWTICO":"WTI (FRED)","DCOILBRENTEU":"Brent (FRED)","GOLDPMGBD228NLBM":"ouro LBMA PM (se disponivel)","IRLTLT01BRM156N":"juro longo Brasil (OCDE)"}
+ "VIXCLS":"VIX","DCOILWTICO":"WTI (FRED)","DCOILBRENTEU":"Brent (FRED)","GOLDPMGBD228NLBM":"ouro LBMA PM (se disponivel)","IRLTLT01BRM156N":"juro longo Brasil (OCDE)",
+  "CPILFESL":"CPI nucleo EUA","BOGMBASE":"base monetaria EUA","IRLTLT01JPM156N":"juro 10a Japao (OCDE)","IRLTLT01GBM156N":"juro 10a Reino Unido (OCDE)","IRLTLT01DEM156N":"juro 10a Alemanha (OCDE)"}
 BCB = {  # codigo SGS: nome
  432:"selic_meta",11:"selic_diaria",4389:"cdi_anualizado",433:"ipca_mensal",13522:"ipca_12m",1:"ptax_venda",21619:"ptax_euro",
  7326:"pib_var_anual",24363:"ibc_br",27841:"saldo_credito_pib"}
