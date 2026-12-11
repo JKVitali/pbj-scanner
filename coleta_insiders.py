@@ -5,8 +5,19 @@ So operacoes no mercado aberto: codigo P (compra) e S (venda). Incremental: reba
 e os que faltam. Os conjuntos saem depois do fim de cada trimestre: o dado mais novo tem ate ~3 meses de atraso."""
 import io, os, re, sys, time, zipfile, datetime as dt
 import pandas as pd, requests
-UA = {"User-Agent": "pbj-scanner research jkvitali@users.noreply.github.com", "Accept-Encoding": "gzip, deflate"}
-BASE = "https://www.sec.gov/files/structureddata/data/form-345-data-sets/{}_form345.zip"
+import functools
+print = functools.partial(print, flush=True)
+UA = {"User-Agent": "PBJ Scanner Joelso Vitali jkvitali@users.noreply.github.com", "Accept-Encoding": "gzip, deflate"}
+PAGINA = "https://www.sec.gov/data-research/sec-markets-data/insider-transactions-data-sets"
+PASTAS = ["/files/structureddata/data/insider-transactions-data-sets/", "/files/datastandardsinnovation/data/insider-transactions-data-sets/"]
+LINKS = {}
+try:
+    html = requests.get(PAGINA, headers=UA, timeout=60).text
+    LINKS = {m.group(2): "https://www.sec.gov" + m.group(1) for m in re.finditer(r'href="(/files/[^"]*?/(\d{4}q\d)_form345\.zip)"', html)}
+    print("trimestres listados na pagina da SEC:", len(LINKS))
+except Exception as e:
+    print("pagina da SEC indisponivel:", e)
+def urls(q): return [LINKS[q]] if q in LINKS else ["https://www.sec.gov" + p + f"{q}_form345.zip" for p in PASTAS]
 OUT, FEITOS, INICIO = "data/insiders.csv", "data/insiders_trimestres.txt", 2016
 norm = lambda s: re.sub(r"[^A-Z0-9]", "", str(s).upper())
 tick = [l.strip() for l in open("acoes_eua.txt") if l.strip() and not l.startswith("#")]
@@ -32,10 +43,15 @@ def le(z, nome):
     return pd.read_csv(z.open(n[0]), sep="\t", dtype=str, low_memory=False, on_bad_lines="skip", encoding_errors="replace")
 def um(q):
     r = None
-    for k in range(3):
-        r = requests.get(BASE.format(q), headers=UA, timeout=300)
+    for u in urls(q):
+        for k in range(2):
+            r = requests.get(u, headers=UA, timeout=180)
+            print(q, "HTTP", r.status_code, len(r.content), "bytes", u.split("/")[-2])
+            if r.status_code == 200: break
+            if r.status_code == 403: break
+            time.sleep(5 * (k + 1))
         if r.status_code == 200: break
-        time.sleep(5 * (k + 1))
+        time.sleep(1)
     if r is None or r.status_code != 200: raise RuntimeError(f"HTTP {None if r is None else r.status_code}")
     z = zipfile.ZipFile(io.BytesIO(r.content))
     s, o, t = le(z, "SUBMISSION.TSV"), le(z, "REPORTINGOWNER.TSV"), le(z, "NONDERIV_TRANS.TSV")
@@ -60,13 +76,14 @@ def main():
     os.makedirs("data", exist_ok=True)
     feitos = set(open(FEITOS).read().split()) if os.path.exists(FEITOS) else set()
     velho = pd.read_csv(OUT, dtype=str) if os.path.exists(OUT) else pd.DataFrame()
-    Q = trimestres(); refazer = [q for q in Q if q not in feitos] + [q for q in Q[-2:] if q in feitos]
+    Q = trimestres(); refazer = [q for q in Q[-2:] if q in feitos] + [q for q in reversed(Q) if q not in feitos]
     novos, ok, erro = [], [], []
     for q in refazer:
         try:
             d = um(q); novos.append(d); ok.append(q); print(q, len(d), "operacoes")
         except Exception as e:
             erro.append(q); print(q, "falhou:", e)
+            if len(erro) >= 3 and not ok: print("SEC recusou 3 trimestres seguidos; parando"); break
         time.sleep(0.5)
     if ok:
         base = velho[~velho["trimestre"].isin(ok)] if len(velho) else velho
