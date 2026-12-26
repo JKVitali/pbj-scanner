@@ -1,361 +1,261 @@
-# Scanner tecnico 1Listao - 19/12/2026
+# Scanner tecnico 1Listao - 26/12/2026
 
-Analisados: **329** | Com alarme: **211**
+Analisados: **328** | Com alarme: **163**
 
 > Ruido conhecido: BIL/SHV/STIP (tipo-caixa) e alts sub-centavo (ELON/ZIL/WILD) podem aparecer com sinal espurio.
 
 
-## Rompimento de ALTA (8)
+## Rompimento de ALTA (1)
 
-- **CXTL11** 385.00 (+5.6%) RSI 74 - vol 19.3x, +0% da max52s
-- **AVGO** 391.05 (+0.5%) RSI 67 - vol 2.6x, -21% da max52s
-- **RMBS** 97.47 (+2.0%) RSI 65 - vol 1.5x, -44% da max52s
-- **LSCC** 185.09 (+2.1%) RSI 79 - vol 1.6x, -3% da max52s
-- **EGLDUSDT** 2.50 (+5.8%) RSI 64 - vol 3.4x, -56% da max52s
-- **ANET** 226.20 (+3.0%) RSI 68 - vol 1.8x, -2% da max52s
-- **AMT** 198.26 (+1.1%) RSI 67 - vol 2.0x, -2% da max52s
-- **PLTR** 204.26 (+4.9%) RSI 68 - vol 2.0x, -4% da max52s
+- **ETER3** 3.86 (+11.9%) RSI 69 - vol 2.5x, -10% da max52s
 
-## Rompimento de BAIXA (5)
+## Rompimento de BAIXA (1)
 
-- **YOLO** 1.93 (-12.6%) RSI 27 - vol 3.0x
-- **DCRUSDT** 7.83 (-9.0%) RSI 22 - vol 3.9x
-- **MSOS** 2.66 (-25.1%) RSI 31 - vol 6.4x
-- **CSED3** 3.20 (-6.4%) RSI 34 - vol 2.6x
-- **WPC** 63.69 (-0.9%) RSI 39 - vol 2.1x
+- **SKYUSDT** 0.01 (-0.0%) RSI 20 - vol 20.0x
 
-## Nova maxima 52 semanas (7)
+## Nova maxima 52 semanas (10)
 
-- **CXTL11** 385.00 (+5.6%) RSI 74
-- **USDTRY** 51.41 (+0.3%) RSI 90
-- **DXY** 106.44 (+0.4%) RSI 69
-- **US03MY** 4.29 (+0.2%) RSI 80
-- **BIL** 91.57 (+0.0%) RSI 100
+- **USDTRY** 51.62 (+0.3%) RSI 86
+- **BIL** 91.32 (+0.0%) RSI 100
+- **SHV** 109.95 (+0.0%) RSI 100
+- **USDARS** 1,630.50 (+0.2%) RSI 58
+- **AMT** 204.29 (+1.5%) RSI 74
 - **RELG11** 69.95 (+0.0%) RSI 89
-- **SHV** 109.87 (-0.3%) RSI 39
+- **CXTL11** 384.39 (+0.0%) RSI 74
+- **US03MY** 4.33 (-0.1%) RSI 82
+- **KNCR11** 104.10 (+1.1%) RSI 63
+- **USDEUR** 0.94 (+0.3%) RSI 68
 
 ## Nova minima 52 semanas (3)
 
-- **DCRUSDT** 7.83 (-9.0%) RSI 22
+- **VSLH11** 1.21 (+0.0%) RSI 19
 - **AMBP3** 0.11 (+0.0%) RSI 27
-- **FESA4** 4.50 (-0.7%) RSI 34
+- **GBPUSD** 1.28 (-0.4%) RSI 27
 
-## ACUMULACAO (squeeze + OBV sobe, fundo range) (6)
+## ACUMULACAO (squeeze + OBV sobe, fundo range) (35)
 
-- **AMAT** 328.26 (+0.5%) RSI 49 - BB 8pct, range 16%
-- **BIDU** 62.15 (+0.4%) RSI 39 - BB 4pct, range 2%
-- **HYG** 76.04 (-0.3%) RSI 44 - BB 11pct, range 28%
-- **NFLX** 61.53 (+1.7%) RSI 52 - BB 5pct, range 9%
-- **INOD** 33.18 (+6.7%) RSI 49 - BB 11pct, range 5%
-- **GLPI** 37.17 (-0.5%) RSI 48 - BB 8pct, range 14%
+- **INOD** 31.70 (+0.1%) RSI 45 - BB 3pct, range 4%
+- **BABA** 85.29 (+0.2%) RSI 43 - BB 4pct, range 4%
+- **BIDU** 63.41 (+0.9%) RSI 43 - BB 4pct, range 3%
+- **IGIB** 50.66 (+0.1%) RSI 54 - BB 10pct, range 49%
+- **NI225** 60,615.39 (+0.7%) RSI 52 - BB 10pct, range 49%
+- **AMAT** 297.52 (-1.5%) RSI 42 - BB 10pct, range 9%
+- **ROSEBTC** 0.00 (-0.3%) RSI 42 - BB 0pct, range 5%
+- **URNM** 38.15 (+0.4%) RSI 50 - BB 0pct, range 10%
+- **ADAUSDT** 0.13 (-0.7%) RSI 47 - BB 1pct, range 9%
+- **NXE** 7.41 (-0.3%) RSI 49 - BB 0pct, range 14%
+- **CCJ** 67.65 (-0.1%) RSI 52 - BB 0pct, range 14%
+- **DNN** 2.05 (+1.5%) RSI 54 - BB 3pct, range 15%
+- **SILJ** 21.49 (+0.2%) RSI 48 - BB 2pct, range 15%
+- **SIL** 70.40 (+0.1%) RSI 48 - BB 2pct, range 19%
+- **PAAS** 33.92 (+0.1%) RSI 43 - BB 9pct, range 11%
+- **AXSUSDT** 0.55 (-0.2%) RSI 48 - BB 5pct, range 7%
+- **ENJUSDT** 0.02 (+0.3%) RSI 43 - BB 0pct, range 3%
+- **CROUSDT** 0.03 (-0.6%) RSI 39 - BB 11pct, range 6%
+- **HUT** 58.90 (+0.4%) RSI 50 - BB 10pct, range 17%
+- **AVAXUSDT** 5.92 (-1.0%) RSI 46 - BB 0pct, range 13%
+- **MKRUSDT** 988.58 (+0.3%) RSI 45 - BB 2pct, range 7%
+- **DOTUSDT** 0.56 (-0.2%) RSI 42 - BB 0pct, range 10%
+- **MANAUSD** 0.05 (-1.4%) RSI 38 - BB 9pct, range 5%
+- **CAKEUSDT** 1.51 (+0.7%) RSI 57 - BB 5pct, range 22%
+- **AAVEUSDT** 95.37 (+0.9%) RSI 52 - BB 8pct, range 29%
+- **SANDUSDT** 0.03 (-0.1%) RSI 47 - BB 0pct, range 7%
+- **ILVUSDT** 1.99 (-1.1%) RSI 46 - BB 0pct, range 8%
+- **GDXJ** 94.59 (+0.4%) RSI 49 - BB 2pct, range 19%
+- **HCTR11** 9.30 (+0.6%) RSI 47 - BB 7pct, range 6%
+- **KIVO11** 50.93 (+0.9%) RSI 55 - BB 12pct, range 33%
+- **XRPUSDT** 0.82 (+0.6%) RSI 50 - BB 12pct, range 13%
+- **CDE** 12.45 (+0.0%) RSI 45 - BB 0pct, range 12%
+- **GFI** 37.19 (+0.8%) RSI 53 - BB 11pct, range 24%
+- **URA** 30.71 (+0.6%) RSI 53 - BB 0pct, range 13%
+- **GLPI** 37.71 (+1.2%) RSI 55 - BB 5pct, range 19%
 
-## DISTRIBUICAO (squeeze + OBV cai, topo range) (2)
+## DISTRIBUICAO (squeeze + OBV cai, topo range) (1)
 
-- **INDA** 52.92 (-0.2%) RSI 58
-- **CXAG11** 71.18 (+0.3%) RSI 50
+- **SB1!** 17.50 (-1.0%) RSI 43
 
 ## Squeeze (rompimento iminente) (17)
 
 - **AMBP3** 0.11 (+0.0%) RSI 27
-- **USDINR** 92.30 (+0.2%) RSI 42
-- **PETR3** 45.86 (+1.7%) RSI 44
-- **TCEHY** 43.40 (-0.5%) RSI 39
-- **CL1!** 81.05 (-0.6%) RSI 45
-- **FXI** 30.60 (+0.6%) RSI 42
-- **TEM** 67.71 (+2.9%) RSI 58
-- **NIFTY** 25,660.25 (-0.0%) RSI 56
-- **SRUUF** 18.08 (+2.4%) RSI 51
-- **KC1!** 287.25 (-0.6%) RSI 58
-- **MCHI** 46.41 (+0.3%) RSI 44
-- **ZS1!** 1,269.75 (+0.8%) RSI 58
-- **SPIB** 32.46 (+0.1%) RSI 54
-- **NLCP** 13.02 (+0.1%) RSI 39
-- **KWEB** 21.82 (+0.1%) RSI 46
+- **LRCUSDT** 0.01 (-1.9%) RSI 39
+- **CL1!** 80.93 (-0.4%) RSI 45
+- **XW1!** 550.25 (-0.5%) RSI 44
+- **FETUSDT** 0.08 (+1.1%) RSI 36
+- **WPM** 136.91 (+1.0%) RSI 56
+- **AUDIOUSDT** 0.01 (-0.0%) RSI 36
+- **TCEHY** 45.83 (+0.1%) RSI 53
+- **SPIB** 32.35 (+0.1%) RSI 57
+- **ZS1!** 1,279.00 (-0.4%) RSI 57
+- **USDINR** 92.85 (+0.1%) RSI 50
 - **OIBR3** 0.10 (+0.0%) RSI 41
 - **OIBR4** 0.50 (+0.0%) RSI 46
+- **CXAG11** 71.04 (+0.1%) RSI 48
+- **ECH** 34.51 (+0.1%) RSI 48
+- **HMY** 14.72 (+0.8%) RSI 51
+- **MCHI** 47.60 (+0.7%) RSI 55
 
-## Death cross (8)
+## Golden cross (1)
 
-- **BOVA11** 162.30 (-0.2%) RSI 40
-- **IBOV** 165,061.41 (+0.0%) RSI 40
-- **EWW** 68.88 (+1.0%) RSI 40
-- **FITB** 46.53 (+1.2%) RSI 35
-- **XLU** 42.97 (+0.6%) RSI 49
-- **XLK** 168.27 (+1.7%) RSI 55
-- **PBR** 16.13 (+1.6%) RSI 44
-- **ZION** 55.60 (+0.7%) RSI 32
+- **XLU** 43.69 (+0.8%) RSI 59
 
-## Reconquistou EMA200 (16)
+## Death cross (5)
 
-- **AVGO** 391.05 (+0.5%) RSI 67
-- **ACB** 3.98 (-3.6%) RSI 45
-- **RMBS** 97.47 (+2.0%) RSI 65
-- **USO** 136.62 (+0.4%) RSI 48
-- **XLE** 60.05 (+2.3%) RSI 45
-- **XLF** 54.91 (+1.2%) RSI 46
-- **AFCG** 3.59 (-1.8%) RSI 58
-- **TEM** 67.71 (+2.9%) RSI 58
-- **ES1!** 7,373.00 (+2.5%) RSI 54
-- **MU** 806.37 (-6.2%) RSI 55
-- **TSLA** 393.33 (+4.6%) RSI 55
-- **COHR** 293.34 (+2.1%) RSI 65
-- **AMD** 512.84 (+1.1%) RSI 58
-- **XLC** 113.99 (+2.6%) RSI 63
-- **ITEQ** 61.13 (+2.1%) RSI 63
-- **XLY** 117.67 (+2.0%) RSI 52
+- **MCB** 82.32 (+1.6%) RSI 38
+- **USB** 53.56 (+1.1%) RSI 42
+- **PBR** 16.38 (+0.2%) RSI 52
+- **DJI** 50,539.15 (+0.9%) RSI 54
+- **NEARUSDT** 2.26 (+0.5%) RSI 37
 
-## Perdeu EMA200 (9)
+## Reconquistou EMA200 (17)
 
-- **DAX** 25,175.51 (+1.4%) RSI 44
-- **IGIB** 50.67 (-0.3%) RSI 46
-- **TLT** 80.34 (-0.3%) RSI 46
-- **BND** 70.87 (+0.1%) RSI 47
-- **IEF** 90.95 (-0.2%) RSI 48
-- **ABEV3** 14.88 (-0.2%) RSI 38
-- **VVIX** 87.58 (-5.8%) RSI 41
-- **VXX** 19.35 (-5.0%) RSI 44
-- **VIX** 17.39 (-14.7%) RSI 42
+- **ETER3** 3.86 (+11.9%) RSI 69
+- **IGIB** 50.66 (+0.1%) RSI 54
+- **EWH** 22.14 (+0.7%) RSI 53
+- **ACB** 4.27 (+7.8%) RSI 56
+- **DELL** 369.71 (+2.5%) RSI 55
+- **LYSDY** 10.67 (+0.0%) RSI 68
+- **NEM** 108.69 (+0.8%) RSI 51
+- **BNY** 142.04 (+0.5%) RSI 48
+- **ABEV3** 14.99 (+0.7%) RSI 43
+- **CXSE3** 18.82 (+1.1%) RSI 42
+- **PETR3** 46.35 (+0.2%) RSI 52
+- **HYG** 76.37 (+0.2%) RSI 64
+- **STAG** 37.91 (+0.7%) RSI 61
+- **PLD** 133.04 (+1.0%) RSI 69
+- **XLI** 169.66 (+0.6%) RSI 58
+- **HGRU11** 118.19 (+2.1%) RSI 62
+- **BRCR11** 39.99 (-0.8%) RSI 53
 
-## MACD cruzou p/ alta (30)
+## Perdeu EMA200 (5)
 
-- **USDTRY** 51.41 (+0.3%) RSI 90
-- **USO** 136.62 (+0.4%) RSI 48
-- **IBIT** 25.82 (-0.9%) RSI 28
-- **BRRR** 12.84 (-1.0%) RSI 28
-- **BTCO** 45.35 (-0.9%) RSI 28
-- **BTCW** 48.11 (-1.0%) RSI 27
-- **HODL** 12.90 (-0.8%) RSI 28
-- **EZBC** 26.37 (-0.8%) RSI 28
-- **BITB** 24.78 (-0.8%) RSI 28
-- **FBTC** 39.67 (-0.9%) RSI 28
-- **MARA** 5.04 (+7.2%) RSI 44
-- **LEU** 79.69 (+7.5%) RSI 45
-- **AFCG** 3.59 (-1.8%) RSI 58
-- **UKOIL** 88.23 (-1.6%) RSI 43
-- **APLD** 12.27 (+6.0%) RSI 44
-- **ES1!** 7,373.00 (+2.5%) RSI 54
-- **SRUUF** 18.08 (+2.4%) RSI 51
-- **BBAI** 1.84 (+15.0%) RSI 50
-- **CORZ** 11.96 (+8.2%) RSI 50
-- **WULF** 11.24 (+9.0%) RSI 51
-- **US30Y** 5.37 (+0.1%) RSI 54
-- **KGC** 18.40 (-0.6%) RSI 41
-- **HL** 11.70 (+1.5%) RSI 41
-- **SPX** 7,301.33 (+1.5%) RSI 52
-- **RBVA11** 7.43 (+1.8%) RSI 45
-- **AMZN** 264.38 (+1.9%) RSI 57
-- **XLRE** 44.30 (+0.2%) RSI 58
-- **GOOGL** 282.49 (+0.9%) RSI 49
-- **BKSY** 18.51 (+15.3%) RSI 54
-- **IMPUY** 10.21 (-1.8%) RSI 49
+- **NI225** 60,615.39 (+0.7%) RSI 52
+- **GSG** 31.80 (-0.9%) RSI 42
+- **RMBS** 94.35 (-2.5%) RSI 60
+- **COHR** 257.40 (-1.7%) RSI 52
+- **EURBRL** 6.02 (-0.5%) RSI 39
 
-## MACD cruzou p/ baixa (14)
+## MACD cruzou p/ alta (18)
 
-- **YOLO** 1.93 (-12.6%) RSI 27
-- **MSOS** 2.66 (-25.1%) RSI 31
-- **IGIB** 50.67 (-0.3%) RSI 46
-- **PAXGUSDT** 3,629.44 (-1.1%) RSI 43
-- **TLT** 80.34 (-0.3%) RSI 46
-- **BND** 70.87 (+0.1%) RSI 47
-- **NG1!** 3.57 (-1.0%) RSI 51
-- **IEF** 90.95 (-0.2%) RSI 48
-- **SNDL** 1.29 (-4.4%) RSI 46
-- **WPM** 133.42 (-0.9%) RSI 52
-- **STIP** 99.17 (-0.4%) RSI 39
-- **SLCE3** 17.22 (-1.5%) RSI 49
-- **TIP** 104.23 (-0.3%) RSI 43
-- **ETER3** 3.40 (+0.9%) RSI 53
+- **ETER3** 3.86 (+11.9%) RSI 69
+- **BIL** 91.32 (+0.0%) RSI 100
+- **SHV** 109.95 (+0.0%) RSI 100
+- **MCB** 82.32 (+1.6%) RSI 38
+- **USB** 53.56 (+1.1%) RSI 42
+- **EWH** 22.14 (+0.7%) RSI 53
+- **PRIO3** 56.53 (-0.4%) RSI 42
+- **WPM** 136.91 (+1.0%) RSI 56
+- **AEM** 171.45 (+0.7%) RSI 50
+- **WPC** 66.32 (+1.1%) RSI 57
+- **TFC** 42.85 (+1.0%) RSI 41
+- **KEY** 18.17 (+0.7%) RSI 39
+- **PNFP** 87.26 (+1.3%) RSI 42
+- **MTB** 192.07 (+0.8%) RSI 37
+- **XLB** 49.73 (+0.9%) RSI 50
+- **PATH** 9.28 (+3.2%) RSI 33
+- **XLV** 181.48 (+1.0%) RSI 54
+- **CPTS11** 6.76 (+2.4%) RSI 55
 
-## Divergencia de ALTA (RSI) (108)
+## MACD cruzou p/ baixa (1)
 
-- **YOLO** 1.93 (-12.6%) RSI 27
-- **MSOS** 2.66 (-25.1%) RSI 31
-- **CSED3** 3.20 (-6.4%) RSI 34
-- **AMAT** 328.26 (+0.5%) RSI 49
-- **BIDU** 62.15 (+0.4%) RSI 39
-- **HYG** 76.04 (-0.3%) RSI 44
-- **ACB** 3.98 (-3.6%) RSI 45
-- **USO** 136.62 (+0.4%) RSI 48
-- **IBIT** 25.82 (-0.9%) RSI 28
-- **BRRR** 12.84 (-1.0%) RSI 28
-- **BOVA11** 162.30 (-0.2%) RSI 40
-- **BTCO** 45.35 (-0.9%) RSI 28
-- **BTCW** 48.11 (-1.0%) RSI 27
-- **HODL** 12.90 (-0.8%) RSI 28
-- **EZBC** 26.37 (-0.8%) RSI 28
-- **BITB** 24.78 (-0.8%) RSI 28
-- **IBOV** 165,061.41 (+0.0%) RSI 40
-- **EWW** 68.88 (+1.0%) RSI 40
-- **FBTC** 39.67 (-0.9%) RSI 28
-- **XLE** 60.05 (+2.3%) RSI 45
-- **XLF** 54.91 (+1.2%) RSI 46
-- **DAX** 25,175.51 (+1.4%) RSI 44
-- **PLATINUM** 1,321.10 (+0.1%) RSI 45
-- **USDINR** 92.30 (+0.2%) RSI 42
-- **PETR3** 45.86 (+1.7%) RSI 44
-- **MARA** 5.04 (+7.2%) RSI 44
-- **LEU** 79.69 (+7.5%) RSI 45
-- **TCEHY** 43.40 (-0.5%) RSI 39
-- **VSLH11** 1.23 (-0.8%) RSI 21
-- **CHGG** 0.47 (-8.7%) RSI 43
-- **PAXGUSDT** 3,629.44 (-1.1%) RSI 43
-- **SILVER** 43.10 (-0.5%) RSI 43
-- **HG1!** 5.47 (+1.0%) RSI 43
-- **CL1!** 81.05 (-0.6%) RSI 45
-- **UKOIL** 88.23 (-1.6%) RSI 43
-- **TLRY** 1.86 (+1.1%) RSI 35
-- **STT** 154.68 (-0.0%) RSI 40
-- **FXI** 30.60 (+0.6%) RSI 42
-- **CGC** 0.42 (-4.1%) RSI 31
-- **APLD** 12.27 (+6.0%) RSI 44
-- **AVAXUSDT** 6.07 (+2.7%) RSI 48
-- **XAUTUSD** 3,636.64 (-1.0%) RSI 44
-- **ETHUSD** 1,520.99 (+6.0%) RSI 47
-- **MANAUSD** 0.05 (+1.0%) RSI 40
-- **LRCX** 197.18 (-1.2%) RSI 48
-- **OJ1!** 128.95 (+4.3%) RSI 50
-- **NVDA** 141.22 (+2.5%) RSI 46
-- **XAUUSD** 3,675.10 (-1.6%) RSI 43
-- **SCRTBTC** 0.00 (+1.3%) RSI 37
-- **ROSEBTC** 0.00 (+1.4%) RSI 40
-- **MKRUSDT** 1,045.20 (-2.4%) RSI 48
-- **SX5E** 6,051.28 (+1.7%) RSI 45
-- **MSFT** 452.15 (+2.9%) RSI 43
-- **IREN** 14.18 (+7.5%) RSI 44
-- **BTCUSD** 45,736.21 (+2.2%) RSI 33
-- **AXSUSDT** 0.54 (+2.7%) RSI 43
-- **ILVUSDT** 2.02 (+3.2%) RSI 46
-- **LDOUSDT** 0.22 (+5.9%) RSI 50
-- **LINKUSDT** 7.88 (+5.9%) RSI 48
-- **SANDUSDT** 0.03 (+4.3%) RSI 44
-- **CROUSDT** 0.03 (+0.1%) RSI 43
-- **CAKEUSDT** 1.42 (+2.7%) RSI 47
-- **ENJUSDT** 0.02 (-0.1%) RSI 39
-- **DOTUSDT** 0.58 (+2.4%) RSI 45
-- **APEUSDT** 0.05 (+2.0%) RSI 43
-- **ADAUSDT** 0.13 (+4.2%) RSI 47
-- **XLB** 48.96 (+1.0%) RSI 41
-- **XW1!** 551.75 (-0.1%) RSI 43
-- **CORN** 16.83 (+0.7%) RSI 41
-- **VALE** 9.66 (-0.4%) RSI 37
-- **VALE3** 55.02 (-0.1%) RSI 35
-- **SLV** 38.51 (-2.0%) RSI 41
-- **SBSW** 7.66 (-2.3%) RSI 41
-- **PLTM** 11.94 (-0.7%) RSI 44
-- **IAU** 68.50 (-1.5%) RSI 43
-- **BRKM5** 1.75 (-0.6%) RSI 32
-- **AMER3** 3.70 (-1.9%) RSI 42
-- **AAOI** 35.40 (-4.9%) RSI 40
-- **BNBUSDT** 443.57 (+2.0%) RSI 34
-- **DB** 31.18 (-0.3%) RSI 40
-- **BNY** 140.61 (+0.9%) RSI 45
-- **COF** 170.95 (+1.0%) RSI 37
-- **CRDO** 102.41 (-4.4%) RSI 46
-- **SOUN** 2.72 (+4.2%) RSI 41
-- **SPPP** 10.24 (-0.7%) RSI 43
-- **UEC** 5.70 (+3.4%) RSI 45
-- **IMCC** 0.37 (-31.6%) RSI 31
-- **FXF** 101.12 (-0.3%) RSI 31
-- **CPER** 32.37 (-0.8%) RSI 39
-- **GSG** 32.03 (+0.3%) RSI 44
-- **DBC** 29.17 (-0.1%) RSI 42
-- **CASH3** 3.49 (-3.1%) RSI 38
-- **CPTS11** 6.38 (+0.6%) RSI 34
-- **KNCR11** 101.65 (+1.6%) RSI 49
-- **CSNA3** 2.77 (+3.4%) RSI 33
-- **DEXP3** 6.64 (+1.7%) RSI 43
-- **SIMH3** 5.26 (+1.9%) RSI 37
-- **USAR** 5.09 (+2.8%) RSI 36
-- **CRLBF** 0.38 (+0.0%) RSI 40
-- **MP** 35.11 (+5.8%) RSI 46
-- **BMNR** 12.67 (+1.3%) RSI 43
-- **SHIBUSDT** 0.00 (+7.7%) RSI 36
-- **SOLUSDT** 58.04 (+3.7%) RSI 39
-- **XRPUSDT** 0.77 (+1.6%) RSI 37
-- **ETHA** 33.84 (+0.4%) RSI 38
-- **COIN** 93.67 (+0.9%) RSI 38
-- **CLSK** 5.50 (+8.4%) RSI 49
-- **MSTR** 59.15 (+0.6%) RSI 31
+- **DXY** 106.06 (-0.3%) RSI 63
 
-## Divergencia de BAIXA (RSI) (12)
+## Divergencia de ALTA (RSI) (56)
 
-- **USDTRY** 51.41 (+0.3%) RSI 90
-- **INDA** 52.92 (-0.2%) RSI 58
-- **DXY** 106.44 (+0.4%) RSI 69
-- **EXR** 155.89 (+0.4%) RSI 52
-- **BRK.B** 576.17 (+1.7%) RSI 57
-- **NG1!** 3.57 (-1.0%) RSI 51
-- **NIFTY** 25,660.25 (-0.0%) RSI 56
-- **USDARS** 1,619.49 (+0.0%) RSI 59
-- **USDEUR** 0.93 (-0.5%) RSI 66
-- **JPYAUD** 0.01 (-0.4%) RSI 66
-- **MGLU3** 8.95 (+1.7%) RSI 51
-- **RIOT** 18.39 (+5.0%) RSI 54
+- **INOD** 31.70 (+0.1%) RSI 45
+- **BABA** 85.29 (+0.2%) RSI 43
+- **BIDU** 63.41 (+0.9%) RSI 43
+- **AMAT** 297.52 (-1.5%) RSI 42
+- **VSLH11** 1.21 (+0.0%) RSI 19
+- **GSG** 31.80 (-0.9%) RSI 42
+- **LRCUSDT** 0.01 (-1.9%) RSI 39
+- **CL1!** 80.93 (-0.4%) RSI 45
+- **IMCC** 0.28 (-9.4%) RSI 30
+- **XW1!** 550.25 (-0.5%) RSI 44
+- **FETUSDT** 0.08 (+1.1%) RSI 36
+- **PRIO3** 56.53 (-0.4%) RSI 42
+- **BRRR** 13.98 (+5.3%) RSI 41
+- **BTCO** 49.33 (+5.3%) RSI 41
+- **BTCW** 52.42 (+5.3%) RSI 41
+- **COIN** 101.72 (+3.6%) RSI 46
+- **DCRUSDT** 7.63 (+1.0%) RSI 30
+- **SCRTBTC** 0.00 (-5.7%) RSI 40
+- **ERGUSDT** 0.15 (+0.6%) RSI 43
+- **USAR** 6.09 (+4.7%) RSI 46
+- **LEU** 79.67 (+0.2%) RSI 46
+- **MARA** 4.90 (+2.7%) RSI 44
+- **BRKM5** 1.86 (+2.2%) RSI 38
+- **COF** 171.88 (+0.6%) RSI 40
+- **UKOIL** 90.80 (+0.2%) RSI 48
+- **CORN** 17.03 (-0.2%) RSI 47
+- **DBC** 28.30 (-0.5%) RSI 35
+- **VALE3** 55.10 (+0.3%) RSI 37
+- **TLRY** 1.74 (+1.2%) RSI 32
+- **WAL** 63.94 (+1.9%) RSI 43
+- **STT** 158.82 (+0.8%) RSI 48
+- **AAOI** 32.19 (-0.5%) RSI 37
+- **CGC** 0.41 (-0.7%) RSI 31
+- **CSED3** 3.24 (+0.3%) RSI 36
+- **CRDO** 94.15 (-2.9%) RSI 42
+- **NVDA** 141.83 (+0.7%) RSI 47
+- **IBIT** 28.10 (+5.4%) RSI 42
+- **HODL** 14.02 (+5.3%) RSI 41
+- **APLD** 11.76 (+1.6%) RSI 44
+- **MSTR** 65.90 (+7.3%) RSI 41
+- **CASH3** 3.62 (+4.9%) RSI 46
+- **BBAS3** 14.44 (-0.4%) RSI 36
+- **ARE** 40.16 (+1.9%) RSI 50
+- **FBTC** 43.12 (+5.1%) RSI 41
+- **ETHA** 35.56 (+3.3%) RSI 46
+- **EZBC** 28.66 (+5.3%) RSI 41
+- **SIMH3** 5.69 (+4.4%) RSI 44
+- **CSNA3** 2.97 (+0.3%) RSI 40
+- **BITB** 26.92 (+5.3%) RSI 41
+- **MSFT** 466.63 (+1.4%) RSI 50
+- **LRCX** 179.05 (-1.2%) RSI 42
+- **VALE** 9.71 (-0.2%) RSI 40
+- **NLCP** 13.10 (-1.9%) RSI 45
+- **FESA4** 4.66 (+0.2%) RSI 42
+- **IIPR** 44.92 (+1.0%) RSI 42
+- **USO** 136.02 (-1.1%) RSI 47
 
-## Volume anormal (33)
+## Divergencia de BAIXA (RSI) (6)
 
-- **YOLO** 1.93 (-12.6%) RSI 27 - vol 3.0x
-- **DCRUSDT** 7.83 (-9.0%) RSI 22 - vol 3.9x
-- **CXTL11** 385.00 (+5.6%) RSI 74 - vol 19.3x
-- **MSOS** 2.66 (-25.1%) RSI 31 - vol 6.4x
-- **CSED3** 3.20 (-6.4%) RSI 34 - vol 2.6x
-- **AVGO** 391.05 (+0.5%) RSI 67 - vol 2.6x
-- **ACB** 3.98 (-3.6%) RSI 45 - vol 3.6x
-- **EGLDUSDT** 2.50 (+5.8%) RSI 64 - vol 3.4x
-- **PLATINUM** 1,321.10 (+0.1%) RSI 45 - vol 19.9x
-- **EXR** 155.89 (+0.4%) RSI 52 - vol 2.6x
-- **CHGG** 0.47 (-8.7%) RSI 43 - vol 3.1x
-- **BRK.B** 576.17 (+1.7%) RSI 57 - vol 4.4x
-- **SILVER** 43.10 (-0.5%) RSI 43 - vol 6.6x
-- **HG1!** 5.47 (+1.0%) RSI 43 - vol 7.1x
-- **TLRY** 1.86 (+1.1%) RSI 35 - vol 3.5x
-- **STT** 154.68 (-0.0%) RSI 40 - vol 2.7x
-- **CGC** 0.42 (-4.1%) RSI 31 - vol 3.3x
-- **SNDL** 1.29 (-4.4%) RSI 46 - vol 3.5x
-- **SKYUSDT** 0.01 (-0.0%) RSI 20 - vol 10.0x
-- **RECR11** 50.42 (+11.9%) RSI 28 - vol 3.5x
-- **KC1!** 287.25 (-0.6%) RSI 58 - vol 19.8x
-- **ZILUSDT** 0.00 (+8.6%) RSI 52 - vol 5.2x
-- **UUUU** 5.91 (+5.9%) RSI 48 - vol 3.3x
-- **FNV** 250.27 (-0.3%) RSI 49 - vol 2.7x
-- **HMY** 14.26 (-0.5%) RSI 46 - vol 3.6x
-- **CXCO11** 69.65 (-2.1%) RSI 41 - vol 3.0x
-- **CHCT** 15.42 (-1.5%) RSI 60 - vol 2.6x
-- **GTY** 27.59 (-0.2%) RSI 42 - vol 2.8x
-- **ARE** 38.42 (-0.2%) RSI 40 - vol 8.8x
-- **STAG** 36.22 (-0.8%) RSI 45 - vol 2.8x
-- **IIPR** 44.34 (+0.9%) RSI 32 - vol 3.1x
-- **FLOKIUSDT** 0.00 (+4.6%) RSI 51 - vol 3.7x
-- **PALLADIUM** 924.50 (+1.2%) RSI 49 - vol 9.1x
+- **USDTRY** 51.62 (+0.3%) RSI 86
+- **USDARS** 1,630.50 (+0.2%) RSI 58
+- **CT1!** 88.19 (-1.4%) RSI 56
+- **JPYAUD** 0.01 (-0.1%) RSI 55
+- **AFCG** 3.58 (-1.6%) RSI 56
+- **CNES11** 1.67 (-1.8%) RSI 54
 
-## RSI sobrevendido (<30) (19)
+## Volume anormal (3)
 
-- **YOLO** 1.93 (-12.6%) RSI 27
-- **DCRUSDT** 7.83 (-9.0%) RSI 22
-- **AMBP3** 0.11 (+0.0%) RSI 27
-- **IBIT** 25.82 (-0.9%) RSI 28
-- **BRRR** 12.84 (-1.0%) RSI 28
-- **BTCO** 45.35 (-0.9%) RSI 28
-- **BTCW** 48.11 (-1.0%) RSI 27
-- **HODL** 12.90 (-0.8%) RSI 28
-- **EZBC** 26.37 (-0.8%) RSI 28
-- **BITB** 24.78 (-0.8%) RSI 28
-- **FBTC** 39.67 (-0.9%) RSI 28
-- **VSLH11** 1.23 (-0.8%) RSI 21
+- **SKYUSDT** 0.01 (-0.0%) RSI 20 - vol 20.0x
+- **ACB** 4.27 (+7.8%) RSI 56 - vol 3.3x
+- **KC1!** 293.15 (-0.8%) RSI 58 - vol 4.5x
+
+## RSI sobrevendido (<30) (11)
+
+- **VSLH11** 1.21 (+0.0%) RSI 19
 - **SKYUSDT** 0.01 (-0.0%) RSI 20
-- **RECR11** 50.42 (+11.9%) RSI 28
-- **GBPUSD** 1.28 (+0.2%) RSI 28
-- **MTB** 188.84 (+0.5%) RSI 29
-- **PATH** 9.12 (+1.4%) RSI 27
-- **AUDIOUSDT** 0.01 (-0.8%) RSI 30
-- **AI** 4.81 (-0.8%) RSI 23
+- **AMBP3** 0.11 (+0.0%) RSI 27
+- **GBPUSD** 1.28 (-0.4%) RSI 27
+- **IMCC** 0.28 (-9.4%) RSI 30
+- **MSOS** 2.27 (+1.3%) RSI 27
+- **AMAR3** 0.58 (+0.0%) RSI 28
+- **AI** 4.79 (-1.2%) RSI 24
+- **CURLF** 3.94 (+1.8%) RSI 20
+- **GTBIF** 3.84 (-0.3%) RSI 23
+- **YOLO** 1.74 (+3.0%) RSI 25
 
-## RSI sobrecomprado (>70) (7)
+## RSI sobrecomprado (>70) (10)
 
-- **CXTL11** 385.00 (+5.6%) RSI 74
-- **USDTRY** 51.41 (+0.3%) RSI 90
-- **LSCC** 185.09 (+2.1%) RSI 79
-- **US03MY** 4.29 (+0.2%) RSI 80
-- **BIL** 91.57 (+0.0%) RSI 100
+- **USDTRY** 51.62 (+0.3%) RSI 86
+- **BIL** 91.32 (+0.0%) RSI 100
+- **SHV** 109.95 (+0.0%) RSI 100
+- **AMT** 204.29 (+1.5%) RSI 74
 - **RELG11** 69.95 (+0.0%) RSI 89
-- **CT1!** 91.81 (+2.4%) RSI 72
+- **CXTL11** 384.39 (+0.0%) RSI 74
+- **US03MY** 4.33 (-0.1%) RSI 82
+- **LSCC** 185.40 (+0.8%) RSI 75
+- **XLC** 118.03 (+1.2%) RSI 70
+- **XLRE** 45.17 (+1.2%) RSI 70
